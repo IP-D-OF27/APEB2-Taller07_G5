@@ -24,3 +24,14 @@ public class Ejercicio_05 {
         System.out.println("Reporte " + Arrays.toString(promediosCualitativos));
     }
 }
+/*
+Reporte [
+Kimberly Gonzalez Promedio: 10.0 Promedio sobresaliente, 
+Mark Hogan Promedio: 10.0 Promedio sobresaliente, 
+Teresa Martinez Promedio: 9.1 Promedio sobresaliente, 
+Julia Johnson Promedio: 7.0 Promedio bueno, 
+Mark Cook Promedio: 6.1 Promedio bueno, 
+Jennifer Manning Promedio: 4.0 Promedio regular, 
+Juan Vasquez Promedio: 8.0 Promedio bueno]
+BUILD SUCCESSFUL (total time: 0 seconds)
+*/
